@@ -1,5 +1,8 @@
 ﻿#include <iostream>
-#include <random> 
+#include <random>
+#include <cstdlib>   // std::rand, std::srand
+#include <ctime>     // std::time
+#include <clocale>   // setlocale
 
 bool randomm(){
     int num, cal;
