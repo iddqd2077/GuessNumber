@@ -1,0 +1,33 @@
+# Build folders
+build/
+out/
+x64/
+x86/
+Debug/
+Release/
+.vs/
+
+# Visual Studio
+*.user
+*.suo
+*.sln.docstates
+*.vcxproj.user
+
+# Binaries / objects
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.tlog
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
